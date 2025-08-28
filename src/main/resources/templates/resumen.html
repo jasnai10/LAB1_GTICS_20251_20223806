@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="https://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Resumen del pedido</title>
+</head>
+<body>
+    <form method="POST" action="/pedido/calificar">
+        <p><strong>Cliente: </strong> <span th:text="${pedido.nombre}"></span></p>
+        <p><strong>Mesa: </strong><span th:text="${pedido.mesa}"></span></p>
+        <h3>Productos Seleccionados:</h3>
+        <ul>
+            <li th:each="producto : ${pedido.productos}">
+                <span th:text="${producto}"></span>
+            </li>
+        </ul>
+
+        <p><strong>Tamaño:</strong> <span th:text="${pedido.tamanio}"></span></p>
+        <p><strong>Cantidad:</strong> <span th:text="${pedido.cantidad}"></span></p>
+        <h3>Adicionales:</h3>
+        <ul>
+            <li th:each="opcion : ${pedido.opcionesAdicionales}">
+                <span th:text="${opcion}"></span>
+            </li>
+        </ul>
+        <br>
+        <p>Total: S/.<span th:text="${total}"></span></p>
+        <button type="submit">Calificar experiencia</button>
+    </form>
+</body>
+</html>

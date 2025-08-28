@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calificación</title>
+</head>
+<body>
+<label>Calificación (1 a 5)</label>
+<form method="POST" action="/pedido/enviar">
+    <select name="rating" required>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+    </select>
+
+    <label>Comentario: </label>
+    <textarea name="comentario"></textarea><br>
+    <button type="submit">Enviar calificación</button>
+</form>
+</body>
+</html>

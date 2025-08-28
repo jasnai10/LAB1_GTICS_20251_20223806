@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+    <meta charset="UTF-8">
+    <title>Realizar Pedido</title>
+</head>
+<body>
+<h1>Realizar Pedido</h1>
+<hr>
+<form method="POST" action="/pedido/guardar">
+  <label>Nombre del cliente:</label>
+  <input type="text" name="nombre"><br>
+  <label>Número de mesa</label>
+  <input type="text" name="mesa">
+
+  <fieldset>
+    <legend>Productos: </legend>
+    <input type="checkbox" name="producto" value="cafe">
+    <label>Café</label><br>
+    <input type="checkbox" name="producto" value="te">
+    <label>Té</label><br>
+    <input type="checkbox" name="producto" value="postre">
+    <label>Postre</label><br>
+  </fieldset>
+
+  <label>Tamaño:</label>
+  <select name="tamanio" required>
+    <option value="pequeño">Pequeño</option>
+    <option value="mediano">Mediano</option>
+    <option value="grande">Grande</option>
+  </select><br>
+
+  <label>Cantidad:</label>
+  <input type="number" name="cantidad"><br>
+
+  <fieldset>
+    <legend>Opciones adicionales: </legend>
+    <input type="checkbox" name="opcionesAdicionales" value="leche_vegetal">
+    <label>Leche vegetal</label><br>
+    <input type="checkbox" name="opcionesAdicionales" value="sin_azucar">
+    <label>Sin azúcar</label><br>
+  </fieldset>
+
+  <button type="submit">Confirmar Pedido</button>
+
+</form>
+
+</body>
+</html>
